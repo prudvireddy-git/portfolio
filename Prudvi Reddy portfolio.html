@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prudvi Reddy | AI/ML engineer and generative AI developer</title>
+<meta name="description" content="Portfolio of Allagadda Prudvi Reddy, an AI/ML engineer building multi agent systems, RAG pipelines and fine tuned LLMs. BTech CSE (AI and ML), Kurnool.">
+<meta property="og:title" content="Prudvi Reddy | AI/ML engineer">
+<meta property="og:description" content="Multi agent systems, LLM automation and fine tuned models, shipped end to end.">
+<meta property="og:image" content="my image.jpeg?v=2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F8F7FC;--surface:#FFFFFF;--line:#E9E6F0;--text:#111111;--muted:#737373;--g1:#111111;--g2:#737373;--accent:#8B5CF6;--accent-alt:#8B5CF6;--accent-ink:#FFFFFF;--ease:cubic-bezier(0.22,1,0.36,1);
+--s50:4px;--s75:8px;--s100:12px;--s200:16px;--s300:24px;--s400:32px;--s500:40px;--s600:48px;--s700:64px;--s900:96px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px);scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Geist",system-ui,sans-serif;font-style:normal;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+.heading-1{font-size:60px;line-height:60px;font-weight:600;text-wrap:balance}
+.heading-2{font-size:48px;line-height:48px;font-weight:600;text-wrap:balance}
+.heading-3{font-size:36px;line-height:40px;font-weight:600;text-wrap:balance}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400;text-wrap:pretty}
+.body-6{font-size:14px;line-height:20px;font-weight:400;text-wrap:pretty}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+.muted{color:var(--muted)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--s300)}
+section{padding:var(--s900) 0}
+.nav{position:fixed;top:calc(env(safe-area-inset-top,0px) + var(--s200));left:50%;transform:translateX(-50%);z-index:20;display:flex;gap:var(--s50);align-items:center;padding:var(--s75);background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 32px rgba(17,17,17,.06);max-width:calc(100% - 24px)}
+.nav a{padding:var(--s75) var(--s100);border-radius:8px;transition:background-color 300ms var(--ease),color 300ms var(--ease),transform 300ms var(--ease)}
+.nav a:hover{background:var(--surface);color:var(--accent)}
+.nav a:active,.btn:active{transform:scale(0.98)}
+.nav a[aria-current="true"]{background:var(--surface);color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--text);outline-offset:2px}
+.skip{position:absolute;left:var(--s200);top:-80px;z-index:30;background:var(--text);color:var(--bg);padding:var(--s75) var(--s100);border-radius:8px}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + var(--s200))}
+.btn{display:inline-flex;align-items:center;gap:var(--s75);padding:var(--s75) var(--s100);border-radius:8px;background:var(--accent);color:var(--accent-ink);transition:opacity 300ms var(--ease),transform 300ms var(--ease),box-shadow 300ms var(--ease)}
+.btn:hover{opacity:.85}
+.btn:not(.ghost):hover{box-shadow:0 8px 24px color-mix(in srgb,var(--accent) 28%,transparent)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero{padding-top:calc(var(--s900) + var(--s400));padding-bottom:var(--s700)}
+.hero h1{max-width:680px;letter-spacing:-1.5px;background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.eyebrow{display:inline-flex;align-items:center;gap:var(--s75);padding:var(--s75) var(--s100);border:1px solid color-mix(in srgb,var(--accent) 24%,var(--line));border-radius:999px;background:color-mix(in srgb,var(--surface) 86%,var(--accent));color:var(--accent)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 14%,transparent)}
+.hero p.sub{max-width:680px;margin-top:var(--s300)}
+.hero .row{display:flex;gap:var(--s200);align-items:center;flex-wrap:wrap;margin-top:var(--s400)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s200);margin-top:var(--s700)}
+.stat,.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:var(--s300);box-shadow:0 8px 28px rgba(17,17,17,.035)}
+.stat{transition:transform 500ms var(--ease),border-color 300ms var(--ease),background-color 300ms var(--ease)}
+.stat:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--surface);box-shadow:0 14px 32px rgba(139,92,246,.1)}
+.stat b{display:block;font-weight:600;font-size:30px;line-height:36px;color:var(--accent)}
+.stat:nth-child(even) b{color:var(--accent-alt)}
+.tag{padding:var(--s400) 0 var(--s600)}
+.tag .wrap{padding:var(--s400);border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 12px 36px rgba(17,17,17,.035)}
+.tag p{max-width:880px;color:var(--text)}
+.tag .w{opacity:.3;transition:opacity 500ms var(--ease)}
+.tag .w.on{opacity:1}
+.wrap>h2::after{content:"";display:block;width:48px;height:4px;margin-top:var(--s200);border-radius:4px;background:var(--accent)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s200);margin-top:var(--s500)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s200);margin-top:var(--s500)}
+.card{transition:transform 500ms var(--ease),border-color 300ms var(--ease),box-shadow 300ms var(--ease)}
+.card:hover{transform:translateY(-4px);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));background:var(--surface);box-shadow:0 16px 38px rgba(139,92,246,.09)}
+.card h3{margin-bottom:var(--s100);transition:color 300ms var(--ease)}
+.card:hover h3{color:var(--accent)}
+.pills{display:flex;flex-wrap:wrap;gap:var(--s75);margin-top:var(--s200)}
+.pill{padding:var(--s50) var(--s100);border:1px solid var(--line);border-radius:8px;background:var(--bg);transition:transform 500ms var(--ease),border-color 300ms var(--ease),color 300ms var(--ease)}
+a.pill:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+.ph{margin-top:var(--s200)}
+.num{display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;margin-bottom:var(--s200)}
+ul.plain{list-style:none;padding:0;display:grid;gap:var(--s100);margin-top:var(--s200)}
+details{border:1px solid var(--line);border-radius:12px;padding:var(--s200) var(--s300);background:var(--surface)}
+details+details{margin-top:var(--s100)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:var(--s200)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";transition:transform 500ms var(--ease)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:var(--s100)}
+.cta{text-align:left}
+footer{border-top:1px solid var(--line);padding:var(--s400) 0}
+footer .wrap{display:flex;justify-content:space-between;gap:var(--s200);flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.in .card,.rv.in .gallery-item,.stats.rv.in .stat{animation:rise-in 650ms var(--ease) both}
+.rv.in .grid2>:nth-child(2),.rv.in .grid3>:nth-child(2),.rv.in .gallery>:nth-child(2),.stats.rv.in>:nth-child(2){animation-delay:90ms}
+.rv.in .grid2>:nth-child(3),.rv.in .grid3>:nth-child(3),.rv.in .gallery>:nth-child(3),.stats.rv.in>:nth-child(3){animation-delay:180ms}
+.rv.in .grid2>:nth-child(4),.stats.rv.in>:nth-child(4){animation-delay:270ms}
+@keyframes rise-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media (max-width:760px){
+.heading-1{font-size:36px;line-height:40px}.heading-2{font-size:30px;line-height:36px}.heading-3{font-size:24px;line-height:32px}
+section{padding:var(--s700) 0}.hero{padding-top:calc(var(--s700) + var(--s600))}
+.stats{grid-template-columns:repeat(2,1fr)}.grid2,.grid3{grid-template-columns:1fr}
+.nav a{padding:var(--s75)}}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.6fr);gap:var(--s700);align-items:center}.profile-card{position:relative;max-width:320px;justify-self:end;padding:var(--s100);border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 24px 60px rgba(17,17,17,.1);transform:rotate(1.5deg);transition:transform 500ms var(--ease),box-shadow 500ms var(--ease)}.profile-card:hover{transform:rotate(0) translateY(-4px);box-shadow:0 28px 64px rgba(139,92,246,.16)}.profile-card::after{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--accent-alt);border-radius:16px;z-index:-1;opacity:.45}.profile-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:8px;animation:portrait-drift 7s var(--ease) infinite alternate}.profile-card .status{position:absolute;right:20px;bottom:20px;padding:8px 12px;border-radius:8px;background:var(--surface);border:1px solid var(--accent);color:var(--accent);box-shadow:0 4px 16px rgba(17,17,17,.08);backdrop-filter:blur(12px)}
+@keyframes portrait-drift{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s200);margin-top:var(--s500)}.gallery-item{min-width:0;padding:var(--s100);border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 8px 28px rgba(17,17,17,.035);transition:border-color 300ms var(--ease),box-shadow 300ms var(--ease)}.gallery-item:hover{border-color:color-mix(in srgb,var(--accent) 38%,var(--line));box-shadow:0 14px 32px rgba(139,92,246,.09)}.gallery-item img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:var(--surface);transition:transform 500ms var(--ease),border-color 300ms var(--ease)}.gallery-item a:hover img{transform:translateY(-2px);border-color:var(--accent)}.gallery-item h3{margin:var(--s100) var(--s50) 0}.gallery-item p{margin:0 var(--s50) var(--s50)}
+.certificate-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s200);margin-top:var(--s500)}.certificate-card{min-width:0;overflow:hidden;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:var(--s200);box-shadow:0 8px 28px rgba(17,17,17,.035);transition:transform 500ms var(--ease),border-color 300ms var(--ease),box-shadow 300ms var(--ease)}.certificate-card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 16px 38px rgba(139,92,246,.09)}.certificate-preview{display:block;width:100%;height:320px;border:1px solid var(--line);border-radius:8px;background:#fff}.certificate-card h3{margin-top:var(--s200)}.certificate-card a{display:inline-block;margin-top:var(--s100);color:var(--accent)}
+.cta{padding:var(--s500);border:1px solid var(--line);border-radius:16px;background:var(--surface);box-shadow:0 12px 36px rgba(17,17,17,.05)}
+details{box-shadow:0 4px 18px rgba(17,17,17,.025)}
+@media(max-width:760px){.hero-layout{grid-template-columns:1fr}.profile-card{max-width:280px;justify-self:start;margin:var(--s200) 0 0 var(--s100)}.tag .wrap{padding:var(--s300)}.gallery{grid-template-columns:1fr 1fr}.certificate-grid{grid-template-columns:1fr}.gallery-item:last-child{grid-column:1/-1}.profile-card::after{display:none}}
+@media (prefers-reduced-motion:reduce){.rv{transform:none}.rv,.tag .w{transition:opacity 300ms linear}.rv.in .card,.rv.in .gallery-item,.stats.rv.in .stat{animation:none}.card,.stat,.pill,.gallery-item img,.profile-card,.profile-card img{transition:opacity 300ms linear}.card:hover,.stat:hover,.gallery-item a:hover img,a.pill:hover,.profile-card:hover{transform:none}.profile-card img{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip button-sm" href="#main">Skip to content</a>
+<nav class="nav button-sm" aria-label="Primary">
+<a href="#work" aria-current="true">Work</a><a href="#achievements">Awards</a><a href="#certificates">Certificates</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</nav>
+<main id="main">
+<section class="hero"><div class="wrap"><div class="hero-layout">
+<div><p class="eyebrow caption-4" style="margin-bottom:var(--s200)">AI and ML student · Kurnool, Andhra Pradesh</p>
+<h1 class="heading-1">AI/ML engineer building LLM products people can actually use</h1>
+<p class="sub body-3 muted">I design multi agent systems, RAG pipelines and fine tuned models, and ship them end to end with Python and FastAPI. BTech student in AI and ML with a Data Science internship behind me.</p>
+<div class="row"><a class="btn button-md" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prudvireddy93%40gmail.com" target="_blank" rel="noopener">Email Prudvi<svg width="16" height="16" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M72 184 184 72M88 72h96v96"/></svg></a>
+<span class="body-6 muted">300+ Smart Interviews problems and 150+ CodeChef problems solved</span></div></div>
+<figure class="profile-card"><img src="my image.jpeg?v=2" alt="Portrait of Allagadda Prudvi Reddy"><figcaption class="status caption-4">Open to internships</figcaption></figure>
+</div>
+<div class="stats rv">
+<div class="stat"><b>300+</b><span class="body-6 muted">Smart Interviews problems solved</span></div>
+<div class="stat"><b>150+</b><span class="body-6 muted">CodeChef problems solved</span></div>
+<div class="stat"><b>8.47</b><span class="body-6 muted">CGPA through 4th semester</span></div>
+<div class="stat"><b>3</b><span class="body-6 muted">Hackathon awards</span></div>
+</div></div></section>
+
+<section class="tag" aria-label="Tagline"><div class="wrap">
+<p class="heading-3" id="tagline">I build AI systems that screen resumes, answer data questions in plain English, and reply with empathy. Then I ship them so real users can try them.</p>
+</div></section>
+
+<section id="work"><div class="wrap rv">
+<h2 class="heading-2">Projects that ship</h2>
+<p class="body-3 muted" style="margin-top:var(--s200);max-width:680px">Each one solves a specific job, from hiring to analytics to conversation.</p>
+<div class="grid2">
+<article class="card"><p class="caption-4 muted">Feb 2026</p><h3 class="title-1">AI powered HR automation system</h3>
+<p class="body-6 muted">Full stack platform for resume screening, interview scheduling and candidate lifecycle management. A TF IDF and cosine similarity ranking engine reached 90%+ relevance accuracy, and Maximum Bipartite Matching removed scheduling conflicts. Groq LLaMA writes role specific interview questions, cutting manual prep time by 70%.</p>
+<div class="pills caption-4"><span class="pill">Python</span><span class="pill">LangChain</span><span class="pill">Groq LLaMA</span><span class="pill">FastAPI</span></div>
+<p class="ph caption-4 muted"><a href="https://github.com/prudvireddy-git" target="_blank" rel="noopener">View GitHub profile →</a></p></article>
+<article class="card"><p class="caption-4 muted">Dec 2025</p><h3 class="title-1">AI data analyst, multi agent system</h3>
+<p class="body-6 muted">Ask questions about your data in plain English and get Pandas and SQL code with 85%+ accuracy. A four agent pipeline (Cleaner, Analyst, Visualization, Insight) cut manual data prep effort by 60%, with interactive Plotly dashboards for non technical users.</p>
+<div class="pills caption-4"><span class="pill">LangChain</span><span class="pill">Streamlit</span><span class="pill">Plotly</span><span class="pill">SQLite</span></div>
+<p class="ph caption-4 muted"><a href="https://github.com/prudvireddy-git" target="_blank" rel="noopener">View GitHub profile →</a></p></article>
+<article class="card"><p class="caption-4 muted">Jul 2026</p><h3 class="title-1">Vedaz astrology assistant</h3>
+<p class="body-6 muted">Qwen2.5 3B Instruct fine tuned with LoRA and Unsloth on a custom 55 conversation multi turn Vedic astrology dataset, for empathetic and safety aware replies. LoRA weights were merged and served through vLLM’s OpenAI compatible API, and the model is published on Hugging Face.</p>
+<div class="pills caption-4"><span class="pill">LoRA</span><span class="pill">Unsloth</span><span class="pill">TRL</span><span class="pill">vLLM</span></div>
+<p class="ph caption-4 muted"><a href="https://github.com/prudvireddy-git" target="_blank" rel="noopener">View GitHub profile →</a></p></article>
+<article class="card"><p class="caption-4 muted">Hackathon 2026</p><h3 class="title-1">Netrik, national level hackathon build</h3>
+<p class="body-6 muted">A team project developed for the Netrik National Level Hackathon at IIITDM Kurnool, earning 2nd place among more than 200 participating teams.</p>
+<div class="pills caption-4"><span class="pill">Python</span><span class="pill">AI/ML</span><span class="pill">Team build</span></div>
+<p class="ph caption-4 muted"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.41.58.jpeg" target="_blank" rel="noopener">View achievement →</a></p></article>
+</div></div></section>
+
+<section id="achievements"><div class="wrap rv">
+<h2 class="heading-2">Awards and achievements</h2>
+<p class="body-3 muted" style="margin-top:var(--s200);max-width:680px">Photos and certificates from national hackathons, coding events and campus recognition.</p>
+<div class="gallery">
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.41.58.jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.41.58.jpeg" alt="Second prize trophy at Netrik National Level Hackathon"></a><h3 class="title-3">Netrik Hackathon trophy</h3><p class="body-6 muted">2nd place among 200+ teams</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03.jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03.jpeg" alt="Netrik Hackathon second place winner with trophy and prize cheque"></a><h3 class="title-3">Netrik prize presentation</h3><p class="body-6 muted">2nd place, IIITDM Kurnool</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.02.jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.02.jpeg" alt="Team with the Netrik Hackathon second place prize cheque"></a><h3 class="title-3">Hackathon team prize</h3><p class="body-6 muted">Netrik National Level Hackathon</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (1).jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (1).jpeg" alt="Third place certificate from the Idea Sprint National Innovation Challenge"></a><h3 class="title-3">Idea Sprint certificate</h3><p class="body-6 muted">3rd place, IIT Tirupati E Summit</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (2).jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (2).jpeg" alt="Idea Sprint National Innovation Challenge winning team on stage"></a><h3 class="title-3">Idea Sprint winning moment</h3><p class="body-6 muted">National Innovation Challenge, IIT Tirupati E Summit</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (3).jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.03 (3).jpeg" alt="Idea Sprint third place prize cheque"></a><h3 class="title-3">Idea Sprint third place prize</h3><p class="body-6 muted">3rd place, National Innovation Challenge</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.38.01.jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.38.01.jpeg" alt="CodeSprint award and certificate of appreciation"></a><h3 class="title-3">CodeSprint recognition</h3><p class="body-6 muted">IEEE IT Society, GPREC</p></article>
+<article class="gallery-item"><a href="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.04 (1).jpeg" target="_blank" rel="noopener"><img src="images of acheivements/WhatsApp Image 2026-11-27 at 22.42.04 (1).jpeg" alt="Smart India Hackathon team at the event"></a><h3 class="title-3">Smart India Hackathon</h3><p class="body-6 muted">Team participation</p></article>
+</div></div></section>
+
+<section id="certificates"><div class="wrap rv">
+<h2 class="heading-2">Certificates</h2>
+<p class="body-3 muted" style="margin-top:var(--s200);max-width:680px">Browse the certificate previews or open each original document.</p>
+<div class="certificate-grid">
+<article class="certificate-card"><iframe class="certificate-preview" src="certificates/NOC26CS80S46100016803206013.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0" title="NPTEL Python for Data Science certificate" loading="lazy"></iframe><h3 class="title-3">Python for Data Science</h3><p class="body-6 muted">NPTEL, 4 week course</p><a class="button-sm" href="certificates/NOC26CS80S46100016803206013.pdf" target="_blank" rel="noopener">Open full certificate →</a></article>
+<article class="certificate-card"><iframe class="certificate-preview" src="certificates/NOC26MG80S359000452 (5).pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0" title="NPTEL Foundations of Entrepreneurship certificate" loading="lazy"></iframe><h3 class="title-3">Foundations of Entrepreneurship</h3><p class="body-6 muted">NPTEL, 12 week course</p><a class="button-sm" href="certificates/NOC26MG80S359000452 (5).pdf" target="_blank" rel="noopener">Open full certificate →</a></article>
+<article class="certificate-card"><iframe class="certificate-preview" src="certificates/ALLAGADDA-PRUDVI-REDDY-Participant-Certificate.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0" title="Java training certificate from EduPyramids and IIT Bombay" loading="lazy"></iframe><h3 class="title-3">Java programming</h3><p class="body-6 muted">EduPyramids, SINE, IIT Bombay</p><a class="button-sm" href="certificates/ALLAGADDA-PRUDVI-REDDY-Participant-Certificate.pdf" target="_blank" rel="noopener">Open full certificate →</a></article>
+<article class="certificate-card"><iframe class="certificate-preview" src="certificates/data science certificate.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0" title="Data Science certificate" loading="lazy"></iframe><h3 class="title-3">Data Science</h3><p class="body-6 muted">Course completion certificate</p><a class="button-sm" href="certificates/data science certificate.pdf" target="_blank" rel="noopener">Open full certificate →</a></article>
+<article class="certificate-card"><iframe class="certificate-preview" src="certificates/UC-1ca234b0-ccc1-44bb-a450-2dd8449b4666.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0" title="Generative AI certificate" loading="lazy"></iframe><h3 class="title-3">Generative AI with LLMs</h3><p class="body-6 muted">Course completion certificate</p><a class="button-sm" href="certificates/UC-1ca234b0-ccc1-44bb-a450-2dd8449b4666.pdf" target="_blank" rel="noopener">Open full certificate →</a></article>
+</div></div></section>
+
+<section id="process"><div class="wrap rv">
+<h2 class="heading-2">How I work</h2>
+<div class="grid3">
+<div class="card"><span class="num title-3">1</span><h3 class="title-1">Define the job</h3><p class="body-6 muted">I start with who uses it and what a good answer looks like, so every model choice has a measurable target.</p></div>
+<div class="card"><span class="num title-3">2</span><h3 class="title-1">Build the pipeline</h3><p class="body-6 muted">Agents, retrieval or fine tuning, chosen by the problem. FastAPI or Streamlit wraps it into something people can open.</p></div>
+<div class="card"><span class="num title-3">3</span><h3 class="title-1">Ship and measure</h3><p class="body-6 muted">I deploy early, check accuracy and time saved, and iterate from real results.</p></div>
+</div></div></section>
+
+<section id="proof"><div class="wrap rv">
+<h2 class="heading-2">Proof</h2>
+<div class="grid2">
+<div class="card"><h3 class="title-1">Awards</h3>
+<ul class="plain body-6 muted">
+<li><b class="title-3" style="color:var(--text)">2nd place</b> of 200+ teams, Netrik National Level Hackathon, IIITDM Kurnool (Feb 2026)</li>
+<li><b class="title-3" style="color:var(--text)">3rd place</b> in National Innovation Challenge, IIT Tirupati E Summit 2026 (Jan 2026)</li>
+<li><b class="title-3" style="color:var(--text)">Top rank</b> in Round 1, IDEA Sprint Hackathon with IIT Tirupati E Cell (Jan 2026)</li>
+<li><b class="title-3" style="color:var(--text)">2nd place</b> INFERA Coding Competition, CodeChef GPREC (Oct 2026)</li>
+<li><b class="title-3" style="color:var(--text)">1st place</b> CodeSprint, IEEE IT Society GPREC</li>
+<li><b class="title-3" style="color:var(--text)">4th place</b> CodeX 4.0, which led to an internship opportunity with WeDevit</li>
+</ul></div>
+<div class="card"><h3 class="title-1">Experience and education</h3>
+<ul class="plain body-6 muted">
+<li><b class="title-3" style="color:var(--text)">Data Science intern</b>, Innovexis Pvt. Ltd. (Intellihire Staffing Solution), Jan to Apr 2026. Applied ML workflows across data driven projects in a professional team.</li>
+<li><b class="title-3" style="color:var(--text)">BTech, Computer Science (AI and ML)</b>, G. Pulla Reddy Engineering College, Kurnool, 2024 to 2028. CGPA 8.47 / 10 through 4th semester.</li>
+<li><b class="title-3" style="color:var(--text)">Certifications</b>: Python for Data Science (NPTEL Elite, top 5% nationwide), Generative AI with LLMs (Udemy), Data Science with Transformers (Udemy), Java Programming (EduPyramids with IIT Bombay).</li>
+</ul></div>
+</div>
+<div class="card" style="margin-top:var(--s200)"><h3 class="title-1">Skills</h3>
+<div class="pills caption-4">
+<span class="pill">Python</span><span class="pill">Java</span><span class="pill">C</span><span class="pill">SQL</span><span class="pill">Machine learning</span><span class="pill">Deep learning</span><span class="pill">NLP</span><span class="pill">Generative AI</span><span class="pill">Agentic AI</span><span class="pill">RAG</span><span class="pill">LoRA fine tuning</span><span class="pill">LangChain</span><span class="pill">LangGraph</span><span class="pill">CrewAI</span><span class="pill">FastAPI</span><span class="pill">Flask</span><span class="pill">Django</span><span class="pill">Streamlit</span><span class="pill">TensorFlow</span><span class="pill">Keras</span><span class="pill">Scikit learn</span><span class="pill">Hugging Face</span><span class="pill">Pandas</span><span class="pill">Plotly</span><span class="pill">OpenAI API</span><span class="pill">Groq</span><span class="pill">NVIDIA NIM</span><span class="pill">Ollama</span><span class="pill">Git</span></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap rv" style="max-width:760px">
+<h2 class="heading-2" style="margin-bottom:var(--s500)">Questions recruiters ask</h2>
+<details><summary class="title-3">What roles are you looking for?</summary><p class="body-6 muted">Internships and entry level roles in AI/ML, generative AI and Python backend work.</p></details>
+<details><summary class="title-3">Do you have professional experience?</summary><p class="body-6 muted">Yes. I completed a Data Science internship at Innovexis Pvt. Ltd. from January to April 2026.</p></details>
+<details><summary class="title-3">Which LLM tools do you use?</summary><p class="body-6 muted">LangChain, LangGraph, CrewAI, Unsloth and Hugging Face, with Groq, OpenAI, NVIDIA NIM and Ollama as model providers.</p></details>
+<details><summary class="title-3">Have you fine tuned a model?</summary><p class="body-6 muted">Yes. I fine tuned Qwen2.5 3B Instruct with LoRA, merged the weights, served it with vLLM and published it on Hugging Face.</p></details>
+<details><summary class="title-3">Can you work in a team and under deadlines?</summary><p class="body-6 muted">Hackathons are my practice for that. I have placed at IIITDM Kurnool and IIT Tirupati events, and I compete in Smart India Hackathon.</p></details>
+<details><summary class="title-3">Where are you based and when can you start?</summary><p class="body-6 muted">I am based in Kurnool, Andhra Pradesh. I am available for internships and entry level roles that fit my academic schedule.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap cta rv">
+<h2 class="heading-2" style="max-width:680px">Have an AI problem worth solving?</h2>
+<p class="body-3 muted" style="margin-top:var(--s200);max-width:680px">Send a short note about the role or project. I reply with questions and a plan, not a template.</p>
+<div class="row" style="display:flex;gap:var(--s200);flex-wrap:wrap;margin-top:var(--s400)">
+<a class="btn button-md" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=prudvireddy93%40gmail.com" target="_blank" rel="noopener">Email Prudvi</a>
+<a class="btn ghost button-md" href="mailto:prudvireddy93@gmail.com">Use email app</a>
+<a class="btn ghost button-md" href="https://github.com/prudvireddy-git" rel="noopener">GitHub</a>
+<a class="btn ghost button-md" href="https://linkedin.com/in/allagadda-prudvi-reddy-020243319" rel="noopener">LinkedIn</a></div>
+</div></section>
+</main>
+<footer><div class="wrap body-6 muted"><span>© 2026 Allagadda Prudvi Reddy</span><span>Built with Geist</span></div></footer>
+<script>
+(function(){
+var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){reduce?el.classList.add("in"):io.observe(el)});
+var t=document.getElementById("tagline"),words=t.textContent.trim().split(/\s+/);
+t.innerHTML=words.map(function(w){return '<span class="w'+(reduce?' on':'')+'">'+w+'</span>'}).join(" ");
+if(!reduce){var wo=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("on");wo.unobserve(e.target)}})},{rootMargin:"0px 0px -35% 0px"});
+t.querySelectorAll(".w").forEach(function(w){wo.observe(w)})}
+var links=[].slice.call(document.querySelectorAll(".nav a")),so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.setAttribute("aria-current",a.getAttribute("href")==="#"+e.target.id?"true":"false")})}})},{rootMargin:"-40% 0px -55% 0px"});
+["work","achievements","certificates","faq","contact"].forEach(function(id){var section=document.getElementById(id);if(section){so.observe(section)}});
+})();
+</script>
+</body>
+</html>
